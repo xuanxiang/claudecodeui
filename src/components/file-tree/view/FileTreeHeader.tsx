@@ -1,7 +1,6 @@
 import { Eye, List, Search, TableProperties, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { Button } from '../../ui/button';
-import { Input } from '../../ui/input';
+import { Button, Input } from '../../../shared/view/ui';
 import type { FileTreeViewMode } from '../types/types';
 
 type FileTreeHeaderProps = {
