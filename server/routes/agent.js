@@ -335,7 +335,7 @@ async function cloneGitHubRepo(githubUrl, githubToken = null, projectPath) {
   return new Promise(async (resolve, reject) => {
     try {
       // Validate GitHub URL
-      if (!githubUrl || !githubUrl.includes('github.com')) {
+      if (!githubUrl) {
         throw new Error('Invalid GitHub URL');
       }
 
